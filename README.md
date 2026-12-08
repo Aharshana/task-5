@@ -2,20 +2,9 @@
 
 A small responsive calculator built for Milestone 5 using HTML, CSS and JavaScript.
 
-## How to run
-1. Download and extract this project folder.
-2. Open `index.html` in a modern browser.
-3. Enter two numbers.
-4. Select Add, Subtract, Multiply or Divide.
 
-No installation, server, API key or internet connection is required.
 
-## Required checks
-- Reads two numeric inputs using number fields.
-- Implements `add()`, `subtract()`, `multiply()` and `divide()` as separate functions.
-- Displays helpful errors for blank inputs, invalid numbers and division by zero.
-- Uses a `switch` statement to select the requested operation.
-- Does not use `eval()`.
+
 
 ## Five test examples
 
@@ -39,6 +28,3 @@ I learned how to separate calculations into reusable functions and validate user
 - `index.html` — complete standalone app, including its CSS and JavaScript.
 - `README.md` — run instructions, required checks and five test examples.
 
-## Submission note
-App/source: provide the view-only link to this project or its `index.html` file.
-The project is self-contained. If you publish it using a static hosting service, share the deployed app URL and keep the source folder available as the companion source.
